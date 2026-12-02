@@ -78,7 +78,7 @@ return {
 	-- SI Unit
 	s(
 		{ trig = "SI", dscr = "SI Unit", snippetType = "autosnippet" },
-		fmta("\\si{<> <>}", { i(1, "val"), i(2, "unit") })
+		fmta("\\qty{<>}{<>}", { i(1, "val"), i(2, "unit") })
 	),
 
     -- Integration

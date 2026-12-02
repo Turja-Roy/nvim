@@ -380,36 +380,6 @@ return {
         { condition = mathzone }
     ),
     s(
-        { trig = "sinh", dscr = "hyperbolic sine", snippetType = "autosnippet" },
-        fmta("\\sinh<>", { d(1, get_visual) }),
-        { condition = mathzone }
-    ),
-    s(
-        { trig = "cosh", dscr = "hyperbolic cosine", snippetType = "autosnippet" },
-        fmta("\\cosh<>", { d(1, get_visual) }),
-        { condition = mathzone }
-    ),
-    s(
-        { trig = "tanh", dscr = "hyperbolic tangent", snippetType = "autosnippet" },
-        fmta("\\tanh<>", { d(1, get_visual) }),
-        { condition = mathzone }
-    ),
-    s(
-        { trig = "asinh", dscr = "hyperbolic sine", snippetType = "autosnippet" },
-        fmta("\\sinh^{-1}<>", { d(1, get_visual) }),
-        { condition = mathzone }
-    ),
-    s(
-        { trig = "acosh", dscr = "hyperbolic cosine", snippetType = "autosnippet" },
-        fmta("\\cosh^{-1}<>", { d(1, get_visual) }),
-        { condition = mathzone }
-    ),
-    s(
-        { trig = "atanh", dscr = "hyperbolic tangent", snippetType = "autosnippet" },
-        fmta("\\tanh^{-1}<>", { d(1, get_visual) }),
-        { condition = mathzone }
-    ),
-    s(
         { trig = "sec", dscr = "hyperbolic tangent", snippetType = "autosnippet" },
         fmta("\\sec<>", { d(1, get_visual) }),
         { condition = mathzone }
@@ -539,7 +509,7 @@ return {
         { condition = mathzone }
     ),
     s(
-        { trig = "([%d%a%)%}%]])xx", dscr = "times", wordTrig = false, regTrig = true, snippetType = "autosnippet" },
+        { trig = "([%d%a%)%}%] ])xx", dscr = "times", wordTrig = false, regTrig = true, snippetType = "autosnippet" },
         fmta(" <>\\times ", { f(function(_, snip) return snip.captures[1] end) }),
         { condition = mathzone }
     ),

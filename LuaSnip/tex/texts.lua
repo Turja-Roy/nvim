@@ -23,7 +23,7 @@ return {
     s({ trig = "tt", dscr = "visual typescript" }, fmta("\\texttt{<>}", { d(1, get_visual) })),
     s({ trig = "bf", dscr = "visual bold" }, fmta("\\textbf{<>}", { d(1, get_visual) })),
     s({ trig = "bf", dscr = "math bold", snippetType = "autosnippet" }, fmta("\\mathbf{<>}", { d(1, get_visual) }), { condition = mathzone }),
-    s({ trig = "bm", dscr = "math bold", snippetType = "autosnippet" }, fmta("\\bm{<>}", { d(1, get_visual) }), { condition = mathzone }),
+    s({ trig = "bmm", dscr = "math bold", snippetType = "autosnippet" }, fmta("\\bm{<>}", { d(1, get_visual) }), { condition = mathzone }),
     s({ trig = "sc", dscr = "visual small caps" }, fmta("\\textsc{<>}", { d(1, get_visual) })),
     s({ trig = "un", dscr = "visual underline" }, fmta("\\underline{<>}", { d(1, get_visual) })),
 

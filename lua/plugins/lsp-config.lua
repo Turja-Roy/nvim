@@ -131,6 +131,18 @@ return {
                         },
                     },
                 },
+                -- Drop texlab's build-log diagnostics (src "latex"): they go stale while
+                -- latexmk rewrites the log. vimtex.lua mirrors compile errors instead.
+                handlers = {
+                    ['textDocument/publishDiagnostics'] = function(err, result, ctx)
+                        if result then
+                            result.diagnostics = vim.tbl_filter(function(d)
+                                return d.source ~= 'latex'
+                            end, result.diagnostics)
+                        end
+                        vim.lsp.handlers['textDocument/publishDiagnostics'](err, result, ctx)
+                    end,
+                },
                 capabilities = capabilities,
                 on_attach = on_attach,
             })

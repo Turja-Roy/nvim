@@ -40,7 +40,7 @@ for key, value in pairs(greek_latex) do
     table.insert(
         greek_snippets,
         s(
-            { trig = "([%d%a]);"..key, dscr = "greek", regTrig = true, wordTrig = false, snippetType="autosnippet" },
+            { trig = "([%w_]);"..key, dscr = "greek", regTrig = true, wordTrig = false, snippetType="autosnippet" },
             fmta("<><>", { f(function(_, snip) return snip.captures[1] end), t(value) }),
             { condition = mathzone }
         )
